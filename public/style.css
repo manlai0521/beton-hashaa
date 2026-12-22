@@ -47,7 +47,7 @@ input[aria-invalid=true] { border-color: var(--red); }
 .intro { display: grid; gap: 12px; }
 .intro h1 { font-size: clamp(50px, 8.200vw, 104px); line-height: .9; max-width: 13em; }
 .intro p { font-size: 19px; max-width: 34em; }
-#scene { display: block; width: 100%; height: clamp(270px, 34vw, 400px); overflow: visible; }
+#scene { display: block; width: 100%; height: clamp(300px, 37vw, 460px); overflow: visible; }
 #scene text { font: 650 16px "Golos Text", sans-serif; fill: var(--ink); }
 .builder { display: grid; gap: 24px; padding-block: 20px 56px; }
 .hero > .builder { max-width: none; background: #fff; padding-inline: max(16px, calc((100% - 1240px) / 2)); }
