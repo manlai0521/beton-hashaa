@@ -71,7 +71,7 @@ function page({ settings, products, works }) {
     <h3>${p.name}</h3>
     <p>${p.descr}</p>
     <p class="spec">Нэг хавтан ${p.panelW} × ${p.panelH} м${p.pricePanel != null && html`, <b>${money(p.pricePanel)}</b>`}</p>
-    <button type="button" class="link" data-pick="${p.id}">Энэ хээгээр тооцоолох</button>
+    <button type="button" class="button plain" data-pick="${p.id}">Энэ хээгээр тооцоолох</button>
   </li>`)}</ul>
 </section>
 
