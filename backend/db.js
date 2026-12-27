@@ -1,5 +1,5 @@
 import { mkdirSync } from 'node:fs';
-import { DEFAULT_SETTINGS, SAMPLE_PRODUCTS } from '../public/shared.js';
+import { DEFAULT_SETTINGS, SAMPLE_PRODUCTS } from '../frontend/shared.js';
 
 const SCHEMA = `
 create table if not exists settings (id int primary key check (id = 1), data jsonb not null);
