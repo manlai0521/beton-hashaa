@@ -2,10 +2,10 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
-import { handle } from './api/index.js';
+import { handle } from './routes.js';
 
-const root = join(import.meta.dirname, 'public');
-const { headers: [{ headers }] } = JSON.parse(await readFile(join(import.meta.dirname, 'vercel.json'), 'utf8'));
+const root = join(import.meta.dirname, '../frontend');
+const { headers: [{ headers }] } = JSON.parse(await readFile(join(import.meta.dirname, '../vercel.json'), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml' };
 const MAX_BODY = 5 * 1024 * 1024;
 

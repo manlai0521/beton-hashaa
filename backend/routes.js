@@ -1,7 +1,7 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { cleanOrder, cleanProduct, cleanSettings, STATUSES } from '../public/shared.js';
-import { INSERT_PRODUCT, UPDATE_PRODUCT, productValues, sql, toProduct } from '../lib/db.js';
-import { adminReady, isAdmin, passwordMatches, sessionCookie } from '../lib/auth.js';
+import { cleanOrder, cleanProduct, cleanSettings, STATUSES } from '../frontend/shared.js';
+import { INSERT_PRODUCT, UPDATE_PRODUCT, productValues, sql, toProduct } from './db.js';
+import { adminReady, isAdmin, passwordMatches, sessionCookie } from './auth.js';
 
 const MAX_IMAGE = 4 * 1024 * 1024;
 

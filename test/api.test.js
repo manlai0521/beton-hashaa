@@ -4,7 +4,7 @@ import { test } from 'node:test';
 process.env.PGLITE_DIR ??= 'memory://';
 process.env.ADMIN_PASSWORD = 'test-password';
 const { handle } = await import('../api/index.js');
-const { calc, cleanPhone, rowOptions } = await import('../public/shared.js');
+const { calc, cleanPhone, rowOptions } = await import('../frontend/shared.js');
 
 let cookie = '';
 const call = async (method, path, body, headers = {}) => {
